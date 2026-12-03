@@ -14,7 +14,7 @@ Compléter avec mes propres mots la colonne de droite ; le premier exemple est f
 | Exemple | Ce que c'est | À quoi cela sert-il ? |
 | --- | --- | --- |
 | Windows / macOS | Système d'exploitation | Faire fonctionner l'appareil et lancer les applications. |
-| Firefox / Chrome | Navigateur | |
+| Firefox / Chrome | Navigateur |C'est un navigateur web qui affiche des sites internet |
 | Google Search | Moteur de recherche | |
 | GitHub Codespaces | Service donnant accès à une machine distante | Permet de créer, modifier et tester des fichiers de code. Leur publication sur GitHub ou via un port Web est une action distincte. |
 | frise-histoire-web.html | Fichier | |
