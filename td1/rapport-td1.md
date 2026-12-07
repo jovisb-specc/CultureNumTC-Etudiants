@@ -14,25 +14,25 @@ Compléter avec mes propres mots la colonne de droite ; le premier exemple est f
 | Exemple | Ce que c'est | À quoi cela sert-il ? |
 | --- | --- | --- |
 | Windows / macOS | Système d'exploitation | Faire fonctionner l'appareil et lancer les applications. |
-| Firefox / Chrome | Navigateur | |
-| Google Search | Moteur de recherche | |
+| Firefox / Chrome | Navigateur |Afficher les pages Web : il demande les pages aux serveurs et les affiche à l'écran|
+| Google Search | Moteur de recherche |Trouver des pages Web à partir de mots-clés, sans connaître leur adresse | 
 | GitHub Codespaces | Service donnant accès à une machine distante | Permet de créer, modifier et tester des fichiers de code. Leur publication sur GitHub ou via un port Web est une action distincte. |
-| frise-histoire-web.html | Fichier | |
-| Internet | Réseau de réseaux | |
-| Serveur Web | Logiciel qui répond aux demandes de pages | |
+| frise-histoire-web.html | Fichier |Présenter l'histoire du Web sous forme de frise chronologique : c'est une page HTML qu'on ouvre dans le navigateur pour voir les grandes dates |
+| Internet | Réseau de réseaux | Relier les ordinateurs du monde entier pour qu'ils puissent échanger des données (pages Web, mails, vidéos…)|
+| Serveur Web | Logiciel qui répond aux demandes de pages |Stocker les pages d'un site et les envoyer au navigateur quand on les demande|
 
 **Attention — public ou privé ?** Votre Codespace est personnel. Le dépôt de départ de BUT TC Toulon appartient à l’enseignant et est public. Une page rendue accessible par un **port Web public** ou un fichier publié sur un **dépôt GitHub public** peut être consulté par d’autres. **Nous n’utilisons pas les outils Git pour ces TD.** Ne publiez pas vos rapports ni de données personnelles.
 
 ## Exercice 2 — Retrouver et ouvrir un fichier
-- Poste local (ordinateur ou celui du voisin) : dossier où le fichier a été téléchargé :
-- Dans le navigateur, je vois :
-- Dans un éditeur de texte brut, je vois :
-- Dans Codespaces, je repère ces balises :
-- Le fichier a-t-il changé ? Ce qui explique la différence d'affichage :
+- Poste local (ordinateur ou celui du voisin) : dossier où le fichier a été téléchargé : dans le dossier **Téléchargements** (Finder → Téléchargements, sur macOS)
+- Dans le navigateur, je vois :une page mise en forme sur fond gris clair avec un cadre blanc, le grand titre bleu « Une brève histoire du Web », puis une frise avec 5 étapes (1989–1991 Naissance, 1993 Mosaic, 1995 JavaScript, 1996 CSS, Années 2000 CMS et participation) encadrées en bleu, et des liens vers le CERN et le W3C. Les balises n'apparaissent pas.
+- Dans un éditeur de texte brut, je vois :le code source avec toutes les balises (`<!doctype html>`, `<head>`, `<style>`, `<h1>`, `<article>`, `<h2>`, `<p>`, `<a>`…) et les règles de style CSS écrites en texte, sans aucune mise en forme.
+- Dans Codespaces, je repère ces balises :`<h1>Une brève histoire du Web</h1>` et `<p>Document pédagogique du TD1 — Culture numérique S5</p>`.
+- Le fichier a-t-il changé ? Ce qui explique la différence d'affichage :Non, c'est exactement le même fichier. L'éditeur montre le texte source tel qu'il est écrit, alors que le navigateur interprète les balises HTML et les styles CSS (la partie `<style>`) pour afficher la page mise en forme.
 
 ## Exercice 3 — Le terminal donne des instructions à l'OS
-- POSTE LOCAL : commande `pwd`, ce que j'obtiens :
-- POSTE LOCAL : commande `dir` ou `ls`, ce que je vois :
+- POSTE LOCAL : commande `pwd`, ce que j'obtiens :`/Users/jovisblanc`. C'est le chemin du dossier où je me trouve, c'est-à-dire mon dossier personnel sur mon Mac.
+- POSTE LOCAL : commande `dir` ou `ls`, ce que je vois :la liste du contenu de mon dossier personnel, avec les dossiers habituels de macOS (Applications, Desktop, Documents, Downloads, Library, Movies, Music, Pictures, Public) et quelques fichiers personnels (des PDF et une image).
 - CODESPACES : commande `pwd`, ce que j'obtiens :
 - CODESPACES : commande `ls`, ce que je vois :
 - CODESPACES : effet de `cd td1/donnees`, puis de `cd ..` :
